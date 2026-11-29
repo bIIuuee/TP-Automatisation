@@ -1,0 +1,2389 @@
+[
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 16,
+    "fail_count": 16,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "admin",
+      "guest",
+      "oracle",
+      "root",
+      "test",
+      "ubuntu",
+      "user"
+    ],
+    "first_seen": "2026-11-23T01:22:34.438000+00:00",
+    "last_seen": "2026-11-23T22:47:41.429000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 15,
+    "fail_count": 15,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "31103",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "admin",
+      "oracle",
+      "postgres",
+      "root",
+      "test",
+      "user"
+    ],
+    "first_seen": "2026-11-22T00:05:14.984000+00:00",
+    "last_seen": "2026-11-22T21:55:47.830000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 13,
+    "fail_count": 13,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "dev-laptop-08",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "test",
+      "ubuntu",
+      "user"
+    ],
+    "first_seen": "2026-11-22T01:05:17.392000+00:00",
+    "last_seen": "2026-11-22T22:27:46.976000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.23",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 13,
+    "fail_count": 11,
+    "success_count": 0,
+    "allowed_count": 2,
+    "max_severity": 10,
+    "hosts": [
+      "db-server-02",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31103",
+      "31104",
+      "31105",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "oracle",
+      "test",
+      "ubuntu",
+      "user"
+    ],
+    "first_seen": "2026-11-23T00:51:05.843000+00:00",
+    "last_seen": "2026-11-23T21:51:25.741000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "documentation_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 11,
+    "fail_count": 11,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "admin",
+      "oracle",
+      "root",
+      "test",
+      "user"
+    ],
+    "first_seen": "2026-11-22T03:24:16.553000+00:00",
+    "last_seen": "2026-11-22T22:08:40.889000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 11,
+    "fail_count": 10,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "31106",
+      "4100",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "root",
+      "ubuntu",
+      "user"
+    ],
+    "first_seen": "2026-11-21T01:28:06.830000+00:00",
+    "last_seen": "2026-11-21T20:38:05.861000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 11,
+    "fail_count": 10,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "db-server-02",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31103",
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "oracle",
+      "postgres",
+      "ubuntu",
+      "user"
+    ],
+    "first_seen": "2026-11-23T00:47:45.070000+00:00",
+    "last_seen": "2026-11-23T22:19:39.826000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.23",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 10,
+    "fail_count": 10,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "fw-gateway",
+      "proxy-10",
+      "win-server-07"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "5712",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "postgres",
+      "test",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-22T00:11:55.146000+00:00",
+    "last_seen": "2026-11-22T22:58:23.090000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "documentation_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 10,
+    "fail_count": 10,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "31103",
+      "31104",
+      "4100",
+      "5710",
+      "5712",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "admin",
+      "test",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-21T01:15:30.625000+00:00",
+    "last_seen": "2026-11-21T23:34:48.706000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 10,
+    "fail_count": 9,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "db-server-02",
+      "fw-gateway",
+      "mail-server-06",
+      "web-server-01"
+    ],
+    "rules": [
+      "31103",
+      "31104",
+      "4100",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "admin",
+      "test",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-23T01:43:05.278000+00:00",
+    "last_seen": "2026-11-23T22:14:32.572000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 10,
+    "fail_count": 9,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "db-server-02",
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "oracle",
+      "root",
+      "test",
+      "ubuntu",
+      "user"
+    ],
+    "first_seen": "2026-11-22T01:13:53.430000+00:00",
+    "last_seen": "2026-11-22T17:27:36.374000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 9,
+    "fail_count": 9,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "proxy-10",
+      "web-server-01",
+      "win-server-07"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "guest",
+      "test"
+    ],
+    "first_seen": "2026-11-21T05:35:04.160000+00:00",
+    "last_seen": "2026-11-21T23:47:23.831000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 9,
+    "fail_count": 9,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "31106",
+      "5710"
+    ],
+    "users": [
+      "root",
+      "test",
+      "user"
+    ],
+    "first_seen": "2026-11-22T00:12:54.672000+00:00",
+    "last_seen": "2026-11-22T23:55:21.823000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 9,
+    "fail_count": 9,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10",
+      "win-server-07"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "5712",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "postgres",
+      "test",
+      "user"
+    ],
+    "first_seen": "2026-11-22T01:10:24.002000+00:00",
+    "last_seen": "2026-11-22T21:04:16.100000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 9,
+    "fail_count": 8,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "db-server-02",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01",
+      "win-server-07"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710",
+      "5712",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "test"
+    ],
+    "first_seen": "2026-11-23T02:37:06.517000+00:00",
+    "last_seen": "2026-11-23T21:50:11.174000+00:00",
+    "score": 80,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 8,
+    "fail_count": 8,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "mail-server-06",
+      "proxy-10"
+    ],
+    "rules": [
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "oracle",
+      "root",
+      "test",
+      "user"
+    ],
+    "first_seen": "2026-11-21T01:55:07.156000+00:00",
+    "last_seen": "2026-11-21T20:31:29.772000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 8,
+    "fail_count": 7,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "db-server-02",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "postgres",
+      "user"
+    ],
+    "first_seen": "2026-11-23T01:39:04.240000+00:00",
+    "last_seen": "2026-11-23T23:57:53.546000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.23",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 8,
+    "fail_count": 7,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "dev-laptop-08",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "31106",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "oracle",
+      "root",
+      "test"
+    ],
+    "first_seen": "2026-11-21T03:35:48.426000+00:00",
+    "last_seen": "2026-11-21T21:03:12.273000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "documentation_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 7,
+    "fail_count": 7,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01",
+      "win-server-07"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "5712",
+      "60104"
+    ],
+    "users": [
+      "guest",
+      "oracle",
+      "postgres",
+      "test",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-21T00:04:45.646000+00:00",
+    "last_seen": "2026-11-21T19:00:17.879000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 7,
+    "fail_count": 7,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "31105",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "test"
+    ],
+    "first_seen": "2026-11-21T01:42:13.530000+00:00",
+    "last_seen": "2026-11-21T22:19:57.029000+00:00",
+    "score": 65,
+    "reputation": "suspicious",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 7,
+    "fail_count": 6,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31105",
+      "4100",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "postgres",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-21T03:47:35.159000+00:00",
+    "last_seen": "2026-11-21T20:55:54.092000+00:00",
+    "score": 80,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 7,
+    "fail_count": 6,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "oracle",
+      "root"
+    ],
+    "first_seen": "2026-11-22T01:06:38.444000+00:00",
+    "last_seen": "2026-11-22T20:24:23.601000+00:00",
+    "score": 60,
+    "reputation": "suspicious",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 5,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "31104",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "oracle",
+      "postgres",
+      "user"
+    ],
+    "first_seen": "2026-11-23T03:33:32.198000+00:00",
+    "last_seen": "2026-11-23T19:43:41.570000+00:00",
+    "score": 85,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "203.0.113.88",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 5,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "app-server-03",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "root",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-23T01:00:47.257000+00:00",
+    "last_seen": "2026-11-23T16:17:39.620000+00:00",
+    "score": 60,
+    "reputation": "suspicious",
+    "tags": [
+      "documentation_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 5,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "dev-laptop-08",
+      "fw-gateway",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "4100",
+      "5712",
+      "60104"
+    ],
+    "users": [
+      "test"
+    ],
+    "first_seen": "2026-11-23T04:13:46.022000+00:00",
+    "last_seen": "2026-11-23T16:39:10.372000+00:00",
+    "score": 80,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 5,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "root",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-22T05:26:32.109000+00:00",
+    "last_seen": "2026-11-22T18:41:12.329000+00:00",
+    "score": 80,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 4,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "mail-server-06",
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "31103",
+      "31105",
+      "31106",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "root"
+    ],
+    "first_seen": "2026-11-23T13:08:55.472000+00:00",
+    "last_seen": "2026-11-23T23:42:52.290000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 4,
+    "fail_count": 4,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "5712"
+    ],
+    "users": [
+      "postgres"
+    ],
+    "first_seen": "2026-11-21T09:32:42.648000+00:00",
+    "last_seen": "2026-11-21T21:44:53.969000+00:00",
+    "score": 80,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 4,
+    "fail_count": 4,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "user"
+    ],
+    "first_seen": "2026-11-22T01:20:47.484000+00:00",
+    "last_seen": "2026-11-22T22:10:06.219000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 4,
+    "fail_count": 3,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "dev-laptop-08",
+      "fw-gateway",
+      "win-server-07"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60104",
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "user"
+    ],
+    "first_seen": "2026-11-21T04:44:46.060000+00:00",
+    "last_seen": "2026-11-21T22:27:21.284000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.0.99",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 3,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 6,
+    "hosts": [
+      "web-server-01"
+    ],
+    "rules": [
+      "31105",
+      "31106"
+    ],
+    "users": [],
+    "first_seen": "2026-11-22T05:46:43.350000+00:00",
+    "last_seen": "2026-11-22T10:07:51.525000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "104.16.132.229",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 3,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "fw-gateway",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-23T02:47:43.157000+00:00",
+    "last_seen": "2026-11-23T19:03:38.049000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "203.0.113.88",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 3,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 6,
+    "hosts": [
+      "mail-server-06",
+      "web-server-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "5710"
+    ],
+    "users": [
+      "root"
+    ],
+    "first_seen": "2026-11-21T02:16:14.379000+00:00",
+    "last_seen": "2026-11-21T07:02:08.587000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "documentation_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 2,
+    "success_count": 3,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "proxy-10",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "4100",
+      "60106"
+    ],
+    "users": [
+      "Administrator",
+      "SYSTEM",
+      "sbernard"
+    ],
+    "first_seen": "2026-11-22T10:10:40.906000+00:00",
+    "last_seen": "2026-11-22T23:45:14.702000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "fail_count": 2,
+    "success_count": 0,
+    "allowed_count": 2,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "31103",
+      "4100",
+      "5712"
+    ],
+    "users": [],
+    "first_seen": "2026-11-23T01:23:15.670000+00:00",
+    "last_seen": "2026-11-23T20:52:09.241000+00:00",
+    "score": 80,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "external_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "1.1.1.1",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 2,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "dev-laptop-08",
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "4100",
+      "60106"
+    ],
+    "users": [
+      "svc_backup"
+    ],
+    "first_seen": "2026-11-21T00:16:13.040000+00:00",
+    "last_seen": "2026-11-21T16:50:50.817000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.0.99",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 2,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 4,
+    "hosts": [
+      "web-server-01"
+    ],
+    "rules": [
+      "31101"
+    ],
+    "users": [],
+    "first_seen": "2026-11-23T08:53:47.269000+00:00",
+    "last_seen": "2026-11-23T21:26:52.153000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 2,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 2,
+    "hosts": [
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-23T02:14:22.228000+00:00",
+    "last_seen": "2026-11-23T04:28:10.183000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "203.0.113.88",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 2,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 10,
+    "hosts": [
+      "app-server-03",
+      "web-server-01"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-22T00:46:56.736000+00:00",
+    "last_seen": "2026-11-22T13:29:55.746000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "documentation_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 2,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 2,
+    "hosts": [
+      "proxy-10",
+      "web-server-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-23T04:06:24.673000+00:00",
+    "last_seen": "2026-11-23T17:47:38.201000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "13.107.42.14",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 1,
+    "success_count": 1,
+    "allowed_count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "fw-gateway",
+      "proxy-10",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "4100",
+      "60106"
+    ],
+    "users": [
+      "svc_backup"
+    ],
+    "first_seen": "2026-11-21T16:48:15.921000+00:00",
+    "last_seen": "2026-11-21T22:20:33.225000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "142.250.185.78",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 1,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "web-server-01",
+      "win-server-07"
+    ],
+    "rules": [
+      "4100",
+      "60106"
+    ],
+    "users": [
+      "Administrator"
+    ],
+    "first_seen": "2026-11-23T02:13:42.644000+00:00",
+    "last_seen": "2026-11-23T22:22:58.605000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "52.94.236.22",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 1,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 2,
+    "hosts": [
+      "fw-gateway",
+      "web-server-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-21T02:49:32.076000+00:00",
+    "last_seen": "2026-11-21T14:28:51.586000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.0.99",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 1,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 4,
+    "hosts": [
+      "web-server-01"
+    ],
+    "rules": [
+      "31101"
+    ],
+    "users": [],
+    "first_seen": "2026-11-21T14:10:14.078000+00:00",
+    "last_seen": "2026-11-21T14:10:14.078000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "13.107.42.14",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 1,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "proxy-10"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-22T01:18:57.667000+00:00",
+    "last_seen": "2026-11-22T01:18:57.667000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "142.250.185.78",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 1,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "web-server-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-21T20:53:43.602000+00:00",
+    "last_seen": "2026-11-21T20:53:43.602000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 1,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "fw-gateway"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-21T17:55:35.144000+00:00",
+    "last_seen": "2026-11-21T17:55:35.144000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "52.94.236.22",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 1,
+    "success_count": 0,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "fw-gateway"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-23T23:59:35.647000+00:00",
+    "last_seen": "2026-11-23T23:59:35.647000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.0.50",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 8,
+    "fail_count": 0,
+    "success_count": 8,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "app-server-03",
+      "backup-09",
+      "db-server-02",
+      "fw-gateway",
+      "web-server-01",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "deploy",
+      "monitor",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-22T05:45:45.949000+00:00",
+    "last_seen": "2026-11-22T22:53:08.777000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.0.50",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 0,
+    "success_count": 5,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "app-server-03",
+      "fw-gateway",
+      "mail-server-06",
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "admin",
+      "deploy",
+      "monitor"
+    ],
+    "first_seen": "2026-11-21T00:20:59.101000+00:00",
+    "last_seen": "2026-11-21T22:28:05.829000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.1.100",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 0,
+    "success_count": 5,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "db-server-02",
+      "mail-server-06",
+      "proxy-10",
+      "win-server-07"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "deploy",
+      "helpdesk",
+      "svc_backup"
+    ],
+    "first_seen": "2026-11-22T06:14:08.158000+00:00",
+    "last_seen": "2026-11-22T17:47:35.255000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.1.5",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 5,
+    "fail_count": 0,
+    "success_count": 5,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "app-server-03",
+      "db-server-02",
+      "web-server-01"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "admin",
+      "deploy",
+      "monitor",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-22T00:26:03.405000+00:00",
+    "last_seen": "2026-11-22T16:58:55.056000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.0.50",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "fail_count": 0,
+    "success_count": 4,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "backup-09",
+      "db-server-02",
+      "proxy-10",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "jdupont",
+      "monitor",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-23T02:22:16.805000+00:00",
+    "last_seen": "2026-11-23T13:49:26.843000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.1.100",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 0,
+    "success_count": 3,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "backup-09",
+      "mail-server-06",
+      "win-server-07"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "deploy",
+      "mmartin",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-21T04:15:50.505000+00:00",
+    "last_seen": "2026-11-21T22:49:29.037000+00:00",
+    "score": 25,
+    "reputation": "low",
+    "tags": [
+      "user_enumeration",
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.2.20",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 0,
+    "success_count": 3,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "mail-server-06",
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor"
+    ],
+    "first_seen": "2026-11-23T04:39:56.088000+00:00",
+    "last_seen": "2026-11-23T16:26:10.836000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "192.168.1.25",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "fail_count": 0,
+    "success_count": 3,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "backup-09",
+      "fw-gateway"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-23T04:43:28.971000+00:00",
+    "last_seen": "2026-11-23T21:27:32.370000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "1.1.1.1",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 0,
+    "allowed_count": 2,
+    "max_severity": 2,
+    "hosts": [
+      "fw-gateway",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-22T11:08:43.750000+00:00",
+    "last_seen": "2026-11-22T21:08:21.923000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.1.5",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 2,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "mail-server-06",
+      "web-server-01"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor"
+    ],
+    "first_seen": "2026-11-23T10:56:49.632000+00:00",
+    "last_seen": "2026-11-23T17:01:40.527000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.2.20",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 2,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "dev-laptop-08",
+      "fw-gateway"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "helpdesk",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-22T19:14:40.579000+00:00",
+    "last_seen": "2026-11-22T19:18:48.766000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.3.10",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 2,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "app-server-03",
+      "backup-09"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-23T09:44:58.502000+00:00",
+    "last_seen": "2026-11-23T11:15:36.426000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "151.101.1.67",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "fw-gateway",
+      "win-workstation-04"
+    ],
+    "rules": [
+      "4100",
+      "60106"
+    ],
+    "users": [
+      "admin"
+    ],
+    "first_seen": "2026-11-21T13:28:02.064000+00:00",
+    "last_seen": "2026-11-21T20:50:53.470000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "34.102.136.180",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "dev-laptop-08",
+      "fw-gateway"
+    ],
+    "rules": [
+      "4100",
+      "60106"
+    ],
+    "users": [
+      "svc_backup"
+    ],
+    "first_seen": "2026-11-21T15:20:15.338000+00:00",
+    "last_seen": "2026-11-21T20:51:34.813000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "34.102.136.180",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "fail_count": 0,
+    "success_count": 2,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "dev-laptop-08"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "sbernard"
+    ],
+    "first_seen": "2026-11-23T04:17:05.317000+00:00",
+    "last_seen": "2026-11-23T18:48:06.947000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.1.100",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "db-server-02"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-23T19:51:57.169000+00:00",
+    "last_seen": "2026-11-23T19:51:57.169000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.1.5",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "db-server-02"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "monitor"
+    ],
+    "first_seen": "2026-11-21T04:04:15.797000+00:00",
+    "last_seen": "2026-11-21T04:04:15.797000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.2.20",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "db-server-02"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-21T10:59:45.230000+00:00",
+    "last_seen": "2026-11-21T10:59:45.230000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.0.3.10",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "win-workstation-04"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "svc_backup"
+    ],
+    "first_seen": "2026-11-21T06:08:02.433000+00:00",
+    "last_seen": "2026-11-21T06:08:02.433000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "104.16.132.229",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 0,
+    "allowed_count": 1,
+    "max_severity": 2,
+    "hosts": [
+      "web-server-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "first_seen": "2026-11-21T14:32:32.092000+00:00",
+    "last_seen": "2026-11-21T14:32:32.092000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "151.101.1.67",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "win-workstation-04"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "Administrator"
+    ],
+    "first_seen": "2026-11-22T20:38:04.540000+00:00",
+    "last_seen": "2026-11-22T20:38:04.540000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "dev-laptop-08"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "admin"
+    ],
+    "first_seen": "2026-11-22T10:58:46.936000+00:00",
+    "last_seen": "2026-11-22T10:58:46.936000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "192.168.1.25",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 3,
+    "hosts": [
+      "fw-gateway"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "monitor"
+    ],
+    "first_seen": "2026-11-21T22:28:22.457000+00:00",
+    "last_seen": "2026-11-21T22:28:22.457000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "allowed_count": 0,
+    "max_severity": 5,
+    "hosts": [
+      "dev-laptop-08"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "jdupont"
+    ],
+    "first_seen": "2026-11-21T08:41:26.525000+00:00",
+    "last_seen": "2026-11-21T08:41:26.525000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "external_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  }
+]

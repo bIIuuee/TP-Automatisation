@@ -1,0 +1,63 @@
+{
+  "flag": "Wazuh{4ut0m4t3d_3nr1chm3nt_m4st3r_2026}",
+  "fragments": [
+    {
+      "time": "2026-11-22T02:55:18.480+0000",
+      "host": "web-prod-01",
+      "rule": "100210",
+      "level": 12,
+      "desc": "Possible malware download detected (curl/wget to external IP).",
+      "source": "download (nom du fichier)",
+      "fragment": "V2F6dWh7NHV",
+      "alert_id": "1795316118.849231"
+    },
+    {
+      "time": "2026-11-22T03:02:41.685+0000",
+      "host": "web-prod-01",
+      "rule": "100200",
+      "level": 12,
+      "desc": "Possible malicious activity: suspicious process execution detected.",
+      "source": "stage (argument --stage)",
+      "fragment": "0MG00dDNkXz",
+      "alert_id": "1795316561.422570"
+    },
+    {
+      "time": "2026-11-22T03:11:05.561+0000",
+      "host": "web-prod-01",
+      "rule": "100220",
+      "level": 10,
+      "desc": "Cron job added by non-standard user (possible persistence).",
+      "source": "cron (argument --beacon)",
+      "fragment": "NucjFjaG0zb",
+      "alert_id": "1795317065.938653"
+    },
+    {
+      "time": "2026-11-22T03:18:22.662+0000",
+      "host": "fw-edge-05",
+      "rule": "100230",
+      "level": 12,
+      "desc": "Possible C2 communication detected.",
+      "source": "C2 (beacon data)",
+      "fragment": "nRfbTRzdDNy",
+      "alert_id": "1795317502.626279"
+    },
+    {
+      "time": "2026-11-22T03:25:09.715+0000",
+      "host": "web-prod-01",
+      "rule": "550",
+      "level": 7,
+      "desc": "Integrity checksum changed / new suspicious file.",
+      "source": "fichier caché (.systemd-)",
+      "fragment": "XzIwMjZ9",
+      "alert_id": "1795317909.602155"
+    }
+  ],
+  "assembled_base64": "V2F6dWh7NHV0MG00dDNkXzNucjFjaG0zbnRfbTRzdDNyXzIwMjZ9",
+  "decoys": {
+    "ZmFrZV9mbGFn": {
+      "decoded": "fake_flag",
+      "hosts": 11
+    }
+  },
+  "triage_level_ge_10": 116
+}

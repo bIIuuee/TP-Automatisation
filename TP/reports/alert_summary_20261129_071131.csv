@@ -1,0 +1,4 @@
+src_ip,period,count,fail_count,success_count,max_severity,hosts,rules,users,first_seen,last_seen,score,reputation,tags,requires_human_review,enrichment_source
+192.168.21.133,2026-11-24T10:00:00+00:00,43,42,1,10,UBUNTU;wazuh-server,5710;5712;5715,admin;fakeuser;git;guest;oracle;postgres;test;ubuntu;wazuh-user,2026-11-24T10:10:27.341000+00:00,2026-11-24T10:39:42.852000+00:00,100,high_risk,brute_force_rule;user_enumeration;success_after_failures;internal_ip,True,mock
+192.168.21.1,2026-11-24T09:00:00+00:00,1,0,1,3,wazuh-server,5715,wazuh-user,2026-11-24T09:26:58.105000+00:00,2026-11-24T09:26:58.105000+00:00,20,low,internal_ip,False,mock
+192.168.21.1,2026-11-24T10:00:00+00:00,1,0,1,3,wazuh-server,5715,wazuh-user,2026-11-24T10:32:24.122000+00:00,2026-11-24T10:32:24.122000+00:00,20,low,internal_ip,False,mock

@@ -1,0 +1,97 @@
+[
+  {
+    "src_ip": "192.168.21.133",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 43,
+    "fail_count": 42,
+    "success_count": 1,
+    "max_severity": 10,
+    "hosts": [
+      "UBUNTU",
+      "wazuh-server"
+    ],
+    "rules": [
+      "5710",
+      "5712",
+      "5715"
+    ],
+    "users": [
+      "admin",
+      "fakeuser",
+      "git",
+      "guest",
+      "oracle",
+      "postgres",
+      "test",
+      "ubuntu",
+      "wazuh-user"
+    ],
+    "first_seen": "2026-11-24T10:10:27.341000+00:00",
+    "last_seen": "2026-11-24T10:39:42.852000+00:00",
+    "score": 100,
+    "reputation": "high_risk",
+    "tags": [
+      "brute_force_rule",
+      "user_enumeration",
+      "success_after_failures",
+      "internal_ip"
+    ],
+    "requires_human_review": true,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "192.168.21.1",
+    "period": "2026-11-24T09:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "wazuh-server"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "wazuh-user"
+    ],
+    "first_seen": "2026-11-24T09:26:58.105000+00:00",
+    "last_seen": "2026-11-24T09:26:58.105000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  },
+  {
+    "src_ip": "192.168.21.1",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 1,
+    "fail_count": 0,
+    "success_count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "wazuh-server"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "wazuh-user"
+    ],
+    "first_seen": "2026-11-24T10:32:24.122000+00:00",
+    "last_seen": "2026-11-24T10:32:24.122000+00:00",
+    "score": 20,
+    "reputation": "low",
+    "tags": [
+      "internal_ip"
+    ],
+    "requires_human_review": false,
+    "enrichment_source": "mock",
+    "enriched": true
+  }
+]
